@@ -1,0 +1,10 @@
+a2a-sdk
+fastmcp
+groq
+langgraph
+langchain-core
+fastapi
+uvicorn
+python-dotenv
+httpx
+pydantic
